@@ -1,4 +1,3 @@
-
 /* =========================================
    ROYAL TRAVELS
    MEDITERRANEAN LUXURY THEME
@@ -95,10 +94,21 @@ section {
     background: transparent;
 }
 
+/* LOGO FIX */
+
 .logo {
     display: flex;
     flex-direction: column;
     gap: 4px;
+
+    background: var(--cream);
+    padding: 12px 20px;
+    border-radius: 14px;
+
+    box-shadow: 0 5px 20px rgba(16, 59, 61, 0.12);
+
+    position: relative;
+    z-index: 101;
 }
 
 .logo-main {
@@ -107,6 +117,7 @@ section {
     font-weight: 700;
     color: var(--navy-dark);
     letter-spacing: -1px;
+    line-height: 1.2;
 }
 
 .logo-main span {
@@ -119,6 +130,8 @@ section {
     color: var(--navy);
 }
 
+/* DESKTOP NAVIGATION LINKS */
+
 .nav-links {
     display: flex;
     align-items: center;
@@ -127,14 +140,15 @@ section {
 
 .nav-links a {
     font-size: 18px;
-    color: var(--navy-dark);
+    color: var(--white);
     position: relative;
     transition: color 0.3s ease;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
 }
 
 .nav-links a:hover,
 .nav-links a.active {
-    color: var(--terracotta);
+    color: var(--gold-light);
 }
 
 .nav-links a::after {
@@ -144,7 +158,7 @@ section {
     bottom: -8px;
     width: 0;
     height: 2px;
-    background: var(--terracotta);
+    background: var(--gold-light);
     transition: width 0.3s ease;
 }
 
@@ -940,6 +954,15 @@ section {
     color: rgba(255,255,255,0.7);
 }
 
+/* Keep footer logo transparent */
+
+.footer-logo {
+    background: transparent;
+    padding: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+
 .footer-brand p {
     font-size: 18px;
     line-height: 2;
@@ -1035,6 +1058,11 @@ section {
         padding: 12px 6%;
     }
 
+    .logo {
+        padding: 9px 14px;
+        border-radius: 12px;
+    }
+
     .logo-main {
         font-size: 28px;
     }
@@ -1054,8 +1082,9 @@ section {
     .menu-toggle span {
         width: 27px;
         height: 3px;
-        background: var(--navy-dark);
+        background: var(--white);
         border-radius: 5px;
+        box-shadow: 0 1px 5px rgba(0, 0, 0, 0.35);
     }
 
     .nav-links {
@@ -1083,6 +1112,12 @@ section {
 
     .nav-links a {
         color: white;
+        text-shadow: none;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+        color: var(--gold-light);
     }
 
     .nav-button {
