@@ -99,35 +99,30 @@ section {
 .logo {
     display: flex;
     flex-direction: column;
-    gap: 4px;
-
-    background: var(--cream);
-    padding: 12px 20px;
-    border-radius: 14px;
-
-    box-shadow: 0 5px 20px rgba(16, 59, 61, 0.12);
-
+    gap: 2px;
+    background: transparent;
+    padding: 0;
+    border-radius: 0;
+    box-shadow: none;
     position: relative;
     z-index: 101;
 }
 
 .logo-main {
-    font-family: var(--heading-font);
-    font-size: 32px;
-    font-weight: 700;
-    color: var(--navy-dark);
-    letter-spacing: -1px;
-    line-height: 1.2;
+    color: #FFFFFF;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
 }
 
 .logo-main span {
-    color: var(--terracotta);
+    color: #E8B96F;
 }
 
 .logo-tagline {
-    font-size: 18px;
-    letter-spacing: 2px;
-    color: var(--navy);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 4.5px;
+    color: rgba(255, 255, 255, 0.95);
+    text-shadow: 0 1px 8px rgba(0, 0, 0, 0.45);
 }
 
 /* DESKTOP NAVIGATION LINKS */
