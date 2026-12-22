@@ -1,0 +1,437 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#F4EFE5">
+    <meta name="description" content="Discover extraordinary destinations and unforgettable attractions around the world with Royal Travels.">
+
+    <title>Royal Travels | Discover The World</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="travel.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header class="navbar">
+
+        <a href="#home" class="logo">
+            <span class="logo-main">Royal<span>Travels</span></span>
+            <span class="logo-tagline">DISCOVER THE WORLD</span>
+        </a>
+
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+            aria-controls="navLinks"
+        >
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home" class="active">Home</a>
+            <a href="#destinations">Destinations</a>
+            <a href="#discover">Attractions</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <a href="#destinations" class="nav-button">
+            Explore More <span>→</span>
+        </a>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section class="hero" id="home">
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+
+                <p class="eyebrow hero-eyebrow">
+                    DISCOVER <span>•</span> EXPLORE <span>•</span> TRAVEL
+                </p>
+
+                <h1>
+                    Explore the
+                    <em>World</em> in Style.
+                </h1>
+
+                <p class="hero-description">
+                    Luxury travel inspiration, remarkable destinations
+                    and unforgettable experiences. Discover the world
+                    one extraordinary place at a time.
+                </p>
+
+                <a href="#destinations" class="primary-button">
+                    Start Your Journey <span>→</span>
+                </a>
+
+                <div class="hero-features">
+
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <path d="M2 12h20"></path>
+                                <path d="M12 2a15 15 0 0 1 0 20"></path>
+                                <path d="M12 2a15 15 0 0 0 0 20"></path>
+                            </svg>
+                        </div>
+                        <p>Worldwide<br>Destinations</p>
+                    </div>
+
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 2 2 9l10 13L22 9 12 2Z"></path>
+                                <path d="m2 9 20 0"></path>
+                                <path d="m12 2-3 7 3 13 3-13-3-7Z"></path>
+                            </svg>
+                        </div>
+                        <p>Premium<br>Experiences</p>
+                    </div>
+
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M3 11a9 9 0 0 1 18 0"></path>
+                                <rect x="2" y="11" width="4" height="8" rx="2"></rect>
+                                <rect x="18" y="11" width="4" height="8" rx="2"></rect>
+                                <path d="M18 19a6 6 0 0 1-6 3h-2"></path>
+                            </svg>
+                        </div>
+                        <p>Travel<br>Inspiration</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="hero-scroll">
+                <span></span>
+                SCROLL TO EXPLORE
+            </div>
+
+        </section>
+
+
+        <!-- INTRODUCTION -->
+
+        <section class="intro-section" id="about">
+
+            <div class="intro-heading">
+
+                <p class="eyebrow">A WORLD OF POSSIBILITIES</p>
+
+                <h2>
+                    Every destination
+                    has a <em>story.</em>
+                </h2>
+
+            </div>
+
+            <div class="intro-content">
+
+                <p>
+                    From vibrant city streets to breathtaking coastlines,
+                    discover places worth experiencing. Royal Travels
+                    brings the world's most exciting destinations closer
+                    to you.
+                </p>
+
+                <a href="#destinations" class="text-link">
+                    Discover our destinations <span>→</span>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- DESTINATIONS -->
+
+        <section class="destinations-section" id="destinations">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">EXPLORE THE WORLD</p>
+
+                    <h2>
+                        Discover <em>destinations.</em>
+                    </h2>
+
+                    <p class="section-description">
+                        Choose a city and uncover the places that make it special.
+                    </p>
+                </div>
+
+                <span class="destination-count">07 DESTINATIONS</span>
+
+            </div>
+
+
+            <!-- SEARCH AND FILTERS -->
+
+            <div class="destination-controls">
+
+                <div class="search-box">
+                    <span aria-hidden="true">⌕</span>
+
+                    <input
+                        type="search"
+                        id="citySearch"
+                        placeholder="Search destinations..."
+                        aria-label="Search destinations"
+                    >
+                </div>
+
+
+                <div class="filter-buttons" id="filterButtons">
+
+                    <button class="filter-button active" data-filter="All">
+                        All
+                    </button>
+
+                    <button class="filter-button" data-filter="Africa">
+                        Africa
+                    </button>
+
+                    <button class="filter-button" data-filter="North America">
+                        North America
+                    </button>
+
+                    <button class="filter-button" data-filter="Europe">
+                        Europe
+                    </button>
+
+                    <button class="filter-button" data-filter="Asia">
+                        Asia
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- CITY CARDS GENERATED BY JAVASCRIPT -->
+
+            <div class="city-grid" id="cityGrid" aria-live="polite">
+                <p class="loading-message">Discovering destinations...</p>
+            </div>
+
+            <p class="empty-message" id="emptyMessage" hidden>
+                No destinations found. Try another search.
+            </p>
+
+        </section>
+
+
+        <!-- CITY DISCOVERY -->
+
+        <section class="discover-section" id="discover">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">YOUR NEXT ADVENTURE</p>
+
+                    <h2 id="selectedCityTitle">
+                        Explore the city.
+                    </h2>
+
+                    <p class="section-description" id="selectedCityDescription">
+                        Select a destination above to discover its attractions.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="city-detail-layout">
+
+                <!-- SELECTED CITY IMAGE -->
+
+                <div class="city-detail-image">
+
+                    <img
+                        id="selectedCityImage"
+                        src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1200&q=85"
+                        alt="Selected destination"
+                    >
+
+                    <div class="image-overlay">
+
+                        <span id="selectedCityCountry">
+                            DESTINATION
+                        </span>
+
+                        <h3 id="selectedCityName">
+                            Discover somewhere new.
+                        </h3>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CITY INFORMATION AND MINI GLOBE -->
+
+                <div class="city-information">
+
+                    <div class="city-info-top">
+
+                        <p class="eyebrow">LOCATION OVERVIEW</p>
+
+                        <h3>Find it on the globe.</h3>
+
+                        <p id="selectedCityInfo">
+                            Select a city to explore its geographical location.
+                        </p>
+
+                    </div>
+
+                    <div class="globe-container" id="cityGlobe">
+                        <p>Select a destination to view its location.</p>
+                    </div>
+
+                    <div class="coordinates" id="cityCoordinates">
+                        <span>LATITUDE: --</span>
+                        <span>LONGITUDE: --</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ATTRACTIONS -->
+
+            <div class="attractions-heading">
+
+                <div>
+                    <p class="eyebrow">THE HIGHLIGHTS</p>
+
+                    <h2>
+                        Places worth <em>discovering.</em>
+                    </h2>
+                </div>
+
+                <span class="attraction-count" id="attractionCount">
+                    0 ATTRACTIONS
+                </span>
+
+            </div>
+
+
+            <!-- ATTRACTIONS GENERATED BY JAVASCRIPT -->
+
+            <div class="attractions-grid" id="attractionsGrid">
+                <p>Select a city to discover its attractions.</p>
+            </div>
+
+        </section>
+
+
+        <!-- CLOSING SECTION -->
+
+        <section class="closing-section">
+
+            <div class="closing-content">
+
+                <p class="eyebrow">THE WORLD IS WAITING</p>
+
+                <h2>
+                    Your next story begins
+                    with a <em>destination.</em>
+                </h2>
+
+                <a href="#destinations" class="primary-button">
+                    Start Exploring <span>→</span>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+
+                <a href="#home" class="logo footer-logo">
+                    <span class="logo-main">Royal<span>Travels</span></span>
+                    <span class="logo-tagline">DISCOVER THE WORLD</span>
+                </a>
+
+                <p>
+                    Discover the world, one destination at a time.
+                    Find inspiration for your next extraordinary journey.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Explore</h3>
+
+                <a href="#destinations">Destinations</a>
+                <a href="#discover">Attractions</a>
+                <a href="#about">About us</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Discover</h3>
+
+                <a href="#destinations">Africa</a>
+                <a href="#destinations">Europe</a>
+                <a href="#destinations">Asia</a>
+                <a href="#destinations">North America</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>© 2026 Royal Travels. All rights reserved.</p>
+
+            <a href="#home">Back to top ↑</a>
+
+        </div>
+
+    </footer>
+
+
+    <script src="travel.js" defer></script>
+
+</body>
+</html>
